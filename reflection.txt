@@ -1,0 +1,9 @@
+reflection
+this was a really interesting and difficult project. my idea for tracking a personal habit was to track how many times i put on my rings and take them off in one day, over the course of a week. i thought this would be fun since i'm someone who wears a lot of rings but often can't keep them on for too long in one go, because i get overstimulated, or feel my fingers change in size throughout the day. there's also one ring i never take off, so that's an interesting data point as well.
+
+I recorded my data in a list with a key for the rings, and found it really hard to start translating it, into p5. I knew we had to use arrays, but I couldn't figure out how to put these specific data sets, until I found a javascript tutorial of how to map an array of objects to a dictionary- which used exactly the kind of data collection format i recorded my data in, so it helped a lot! I had to troubleshoot a lot since this project really made me try entirely new things and I kept duplicating my files and reworking my code, until it honestly got kind of confusing. I also found it hard to deal with sound- it was very tempramental, and my bell sound still doesn't ring as perfectly as I wish it would. Still I'm happy with how it turned out!!
+
+there's one bell for the seven rings i wore this week, and each bell "rings" when it was taken on and off, green for on, red for off. the hanging frame for the bells is inspired by traditional kutch hanging bell decors- a common bell decoration found in India. 
+
+++ questions
+i learned that i wear and take off my rings a ridiculous amount. something lost through this data visualization was the beauty and uniqueness of my ring collection- since the bells used to depict all look the same. 
